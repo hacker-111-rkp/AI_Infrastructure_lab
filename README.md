@@ -4,7 +4,7 @@ project_1
 
 ## Overview
 
-AI Infrastructure Lab is a simulation of a GPU cluster management system inspired by the resource scheduling challenges faced in large-scale AI and machine learning environments.
+AI Infrastructure Lab is a simulations of a GPU cluster management system inspired by the resource scheduling challenges faced in large-scale AI and machine learning environments.
 
 The project focuses on building core infrastructure components such as GPU scheduling, job management, queue handling, resource allocation, and memory-aware scheduling.
 
